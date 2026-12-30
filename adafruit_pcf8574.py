@@ -136,7 +136,8 @@ class DigitalInOut:
         pull-down resistors are NOT supported!
         """
         self.direction = digitalio.Direction.INPUT
-        self.pull = pull
+        if pull is not None:
+            self.pull = pull
 
     # pylint: enable=unused-argument
 
